@@ -1,0 +1,8 @@
+<resources>
+    <item type="id" name="mode_name" />
+    <item type="id" name="mode_note" />
+    <item type="id" name="mode_current" />
+    <item type="id" name="mode_voltage" />
+    <item type="id" name="mode_feed" />
+    <item type="id" name="mode_feed_switch" />
+</resources>
