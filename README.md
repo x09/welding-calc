@@ -54,7 +54,7 @@ Debug APK предназначен для проверки. Для публик�
 
 Автотесты проверяют десятичный ввод, недопустимые параметры, паспортные границы MMA, табличные точки и интерполяцию MAG, ограничения тока, предупреждения и монотонность результатов. Robolectric проверяет оба экрана расчёта на Android 6, 8, 9 и 15; на Android 15 дополнительно проверяются переключатель подачи, отправка расчёта, очистка устаревшего результата и восстановление после пересоздания Activity. Это JVM-проверки Android-кода, не испытания на физических устройствах.
 
-Команда `./gradlew testDebugUnitTest lintDebug assembleDebug` выполняет тесты, Android Lint и сборку APK. Внешний вид экранов рендерится Android-графикой Robolectric в `app/build/screenshots`.
+GitHub Actions выполняет тесты, Android Lint и сборку APK командой `./gradlew testDebugUnitTest lintDebug assembleDebug`. Внешний вид экранов рендерится Android-графикой Robolectric в `app/build/screenshots`.
 
 Минимум Android 6.0 выбран для широкого охвата: приложение не требует современных сетевых сервисов или тяжёлых библиотек. `targetSdk 35` задаёт поведение на Android 15, а `minSdk 23` разрешает установку начиная с Android 6.0. [Пояснение Android Developers](https://developer.android.com/guide/topics/manifest/uses-sdk-element).
 
