@@ -6,6 +6,9 @@ Android-приложение на русском языке для подбор�
 
 Готовый APK: [последний релиз](https://github.com/x09/welding-calc/releases/latest). Минимальная версия Android — 6.0. Устанавливайте обновления поверх предыдущей версии, чтобы сохранить свои режимы.
 
+<img width="30%" height="30%" alt="изображение" src="https://github.com/user-attachments/assets/eb71f83e-cba4-4b18-b5f9-6ca4157d70d1" /> <img width="30%" height="30%" alt="изображение" src="https://github.com/user-attachments/assets/a623e097-6a5b-46e3-8b4c-178d1f74e031" /> <img width="30%" height="30%" alt="изображение" src="https://github.com/user-attachments/assets/4c03bb31-dd2c-4cd7-8814-3c71410a9ebc" />
+
+
 ## Возможности
 
 - Первый экран: выбор ручной дуговой сварки (MMA) или полуавтомата в чистом CO₂ (MAG).
